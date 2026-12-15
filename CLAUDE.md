@@ -18,10 +18,15 @@ characterizations ("critics argue…", "the majority said…") rather than adopt
   3. Congressional Research Service reports.
   4. Established news outlets (Roll Call, Punchbowl, AP, Bloomberg Government, Axios,
      The Hill, etc.) — for current events and reported plans only, always attributed.
+- **Try hard to find an authoritative source** (tiers 1–3) before settling for anything
+  else.
+- **If you must rely on Wikipedia, a blog, an advocacy group, or another non-preferred
+  source** — or on a source you could not open to confirm the statement — cite it anyway
+  and tag the statement **[verify]**. Remove the tag only when a preferred source is added.
 - **Do not drop unverified items.** If a statement cannot yet be tied to a source, keep
   it and tag it **[verify]**. Remove `[verify]` only when you add a citation.
-- Do not cite Wikipedia, blogs, or advocacy groups for facts; advocacy sources may be
-  cited only as evidence of a group's own position, attributed as such.
+- Advocacy sources may be cited without **[verify]** only as evidence of a group's own
+  position, attributed as such.
 
 ## Ground rules for edits
 
